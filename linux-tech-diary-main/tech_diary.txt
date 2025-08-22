@@ -1,0 +1,18 @@
+My Profile,
+
+Name: Sarfraz Ahmed
+Roll No: 786
+--- My 5 Favorite Linux Commands ---
+1. ls - Lists all files and directories in the current location.
+2. pwd - Prints the working directory, showing my current location.
+3. cd - Changes the current directory to the one specified.
+4. cat - Displays the content of files.
+5. man - Shows the manual for any command.
+--- Command Logbook ---
+
+   12  echo "2. pwd - Prints the working directory, showing my current location." >> commands.txt
+   13  echo "3. cd - Changes the current directory to the one specified." >> commands.txt
+   14  echo "4. cat - Displays the content of files." >> commands.txt
+   15  echo "5. man - Shows the manual for any command." >> commands.txt
+   16  history | tail -n 5 > log.txt
+Quote: "Keep learning, keep growing!"

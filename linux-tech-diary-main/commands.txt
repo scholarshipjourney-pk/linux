@@ -1,0 +1,6 @@
+--- My 5 Favorite Linux Commands ---
+1. ls - Lists all files and directories in the current location.
+2. pwd - Prints the working directory, showing my current location.
+3. cd - Changes the current directory to the one specified.
+4. cat - Displays the content of files.
+5. man - Shows the manual for any command.
